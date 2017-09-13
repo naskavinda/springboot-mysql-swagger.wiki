@@ -1,5 +1,14 @@
 # Welcome to the springboot-mysql-swagger wiki!
 
+## What's included
+This project is based on the Spring Boot
+
+* Maven
+* Swagger 
+* Spring web
+* Spring Core - Lombok
+* Spring Data - Hibernate & MySQL
+
 ## Configuration 
 
 MySQL database configuration is controlled by adding external configuration properties.This properties already added, but you have to change username and password. (springboot-mysql-swagger/src/main/resources/application.properties). 
