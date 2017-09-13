@@ -2,5 +2,11 @@
 
 ## Configuration 
 
-If You want to run this project your own. you have to change the property file. It's contain in under resource folder (springboot-mysql-swagger/src/main/resources/application.properties). 
+MySQL database configuration is controlled by adding external configuration properties.This properties already added, but you have to change username and password. (springboot-mysql-swagger/src/main/resources/application.properties). 
+
+`spring.jpa.hibernate.ddl-auto=update`  
+`spring.datasource.url=jdbc:mysql://localhost:3307/library`  
+`spring.datasource.username=root`  
+`spring.datasource.password=1234`  
+
 
