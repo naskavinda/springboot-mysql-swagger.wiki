@@ -17,5 +17,3 @@ Create a MySQL database with the name `library`. MySQL database configuration is
 `spring.datasource.url=jdbc:mysql://localhost:3307/library`  
 `spring.datasource.username=root`  
 `spring.datasource.password=1234`  
-
-
